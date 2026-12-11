@@ -1,0 +1,92 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tesla Robotaxi Dallas service area (current)",
+    "valid_from": "2026-11-25",
+    "area_sq_mi_computed": 150.4,
+    "source": "Robotaxi Tracker service-areas API (robotaxitracker.com), which reports it as taken from the Tesla Robotaxi app's fleet-area data",
+    "retrieved": "2026-12-11",
+    "license": "not stated by source; attribute Robotaxi Tracker",
+    "precision": "17-vertex polygon as served by source"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -96.9239655,
+       32.8162041
+      ],
+      [
+       -96.9245911,
+       32.7913513
+      ],
+      [
+       -96.9224167,
+       32.7462082
+      ],
+      [
+       -96.8146667,
+       32.7349625
+      ],
+      [
+       -96.7857285,
+       32.7425423
+      ],
+      [
+       -96.7519608,
+       32.7634583
+      ],
+      [
+       -96.7371063,
+       32.7791214
+      ],
+      [
+       -96.7090683,
+       32.8825188
+      ],
+      [
+       -96.7186661,
+       32.9563751
+      ],
+      [
+       -96.8447647,
+       32.955986
+      ],
+      [
+       -96.8511505,
+       32.9546623
+      ],
+      [
+       -96.9028015,
+       32.9555206
+      ],
+      [
+       -96.8722916,
+       32.8536453
+      ],
+      [
+       -96.8763657,
+       32.8453026
+      ],
+      [
+       -96.8838196,
+       32.8382759
+      ],
+      [
+       -96.8995361,
+       32.8221626
+      ],
+      [
+       -96.9239655,
+       32.8162041
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

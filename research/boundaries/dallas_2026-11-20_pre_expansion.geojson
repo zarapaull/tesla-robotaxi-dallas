@@ -1,0 +1,102 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tesla Robotaxi Dallas service area before the Nov 25 expansion",
+    "valid_from": "2026-11-20",
+    "valid_to": "2026-11-24",
+    "area_sq_mi_computed": 85.6,
+    "area_sq_mi_reported": 82,
+    "source": "Hand-traced from Tesla's @robotaxi 'Old vs New' map image (via notateslaapp.com, 2026-11-25). South/west edges reuse the current polygon's vertices, which the image shows unchanged.",
+    "method": "Pixel coordinates georeferenced linearly using the shared SW corner and checked against the Downtown Dallas and Highland Park labels (both within ~0.005 deg)",
+    "retrieved": "2026-12-11",
+    "precision": "approximate, roughly +/- 0.5 km; area ~4% above reported"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -96.9239655,
+       32.8162041
+      ],
+      [
+       -96.8668,
+       32.8367
+      ],
+      [
+       -96.8446,
+       32.8513
+      ],
+      [
+       -96.8564,
+       32.8589
+      ],
+      [
+       -96.8286,
+       32.8747
+      ],
+      [
+       -96.7751,
+       32.8735
+      ],
+      [
+       -96.7709,
+       32.8735
+      ],
+      [
+       -96.7709,
+       32.8852
+      ],
+      [
+       -96.7556,
+       32.8852
+      ],
+      [
+       -96.7361,
+       32.863
+      ],
+      [
+       -96.7264,
+       32.825
+      ],
+      [
+       -96.7334,
+       32.8017
+      ],
+      [
+       -96.7371063,
+       32.7791214
+      ],
+      [
+       -96.7519608,
+       32.7634583
+      ],
+      [
+       -96.7857285,
+       32.7425423
+      ],
+      [
+       -96.8146667,
+       32.7349625
+      ],
+      [
+       -96.9224167,
+       32.7462082
+      ],
+      [
+       -96.9245911,
+       32.7913513
+      ],
+      [
+       -96.9239655,
+       32.8162041
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}
