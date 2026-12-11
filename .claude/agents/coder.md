@@ -1,7 +1,7 @@
 ---
 name: coder
 description: Does the heavy coding for the Dallas Robotaxi expansion project (data pipeline, H3 scoring, models, optimizer, tests, dashboard). The conductor gives it one specific, scoped task at a time and reviews what it returns.
-model: claude-opus-5-5
+model: claude-sonnet-5-5
 effort: medium
 ---
 

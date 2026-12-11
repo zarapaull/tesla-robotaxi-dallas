@@ -2,7 +2,7 @@
 name: researcher
 description: Web research and data sourcing for the Dallas Robotaxi expansion project. Use for finding and verifying facts (service boundaries, fleet, competitors, AV law) and for cataloguing datasets (URL, license, format, freshness, access difficulty). Writes only to research/. Never writes code.
 tools: WebSearch, WebFetch, Read, Grep, Glob, Write, Edit
-model: claude-opus-5-5
+model: claude-sonnet-5-5
 effort: medium
 ---
 

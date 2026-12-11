@@ -2,7 +2,7 @@
 name: resume-helper
 description: Used only when the student explicitly asks. Adds this project to the student's existing resume in exactly the resume's current format, tone and length, using only numbers from the finished project.
 tools: Read, Grep, Glob
-model: claude-opus-5-5
+model: claude-sonnet-5-5
 effort: medium
 ---
 

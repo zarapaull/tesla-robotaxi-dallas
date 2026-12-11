@@ -18,6 +18,11 @@ Purpose: a portfolio project for a Tesla internship application. The student mus
 - When there's a choice, recommend one option and say why.
 - **The student writes the README and the final report.** Give outlines and review drafts; don't write them.
 
+## Scope and timeline (agreed 2026-12-11)
+- Claude Pro plan, so subagents run on Sonnet 5.5 to save usage. Student has 1–2 hrs/week; target: done before 2027-01-01.
+- Lean scope: Week 1 = boundary research + H3 grid + Census population/jobs. Week 2 = demand index, difficulty score (crashes + OSM), optimizer. Week 3 = backtest, one shareable interactive map, README (student writes it).
+- Deferred to January or later: ML transfer model (Chicago/RideAustin), Miami, the full dashboard with many layers and sliders, the Austin backtest.
+
 ## Git rule (strict)
 - **Never run `git add`, `git commit` or `git push`, and never let a subagent run them.** `.claude/settings.json` denies them.
 - Read-only git (`git status`, `git diff`, `git log`) is fine.
