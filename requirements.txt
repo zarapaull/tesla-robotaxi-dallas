@@ -1,0 +1,20 @@
+# Core data handling
+pandas>=2.0,<3
+numpy>=1.24
+
+# Geospatial: geopandas reads shapefiles/GeoJSON, shapely does geometry math,
+# h3 is Uber's hexagon grid library (we use the v4 API)
+geopandas>=1.0,<2
+shapely>=2.0
+pyogrio>=0.7
+h3>=4.0,<5
+
+# Downloading data and keeping the API key out of code
+requests>=2.31
+python-dotenv>=1.0
+
+# Maps
+folium>=0.15
+
+# Tests
+pytest>=8.0
