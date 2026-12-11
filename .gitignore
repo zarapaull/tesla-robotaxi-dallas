@@ -28,3 +28,7 @@ __pycache__/
 .DS_Store
 .vscode/
 .idea/
+
+# --- Generated interactive maps: large (10+ MB) and rebuilt by src/maps/*.py.
+#     Static PNGs in figures/ ARE committed; a slimmed public map comes later. ---
+figures/*.html
