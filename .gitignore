@@ -1,0 +1,30 @@
+# --- Data: large raw files stay out of the repo; scripts re-download them ---
+data/raw/
+data/interim/
+*.zip
+*.gz
+*.csv.gz
+
+# --- Secrets: API keys go in .env, never in code ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Claude Code: personal settings stay local (shared settings.json IS committed) ---
+.claude/settings.local.json
+
+# --- OS / editor clutter ---
+.DS_Store
+.vscode/
+.idea/
