@@ -1,0 +1,11 @@
+method,difficulty_weight,overlap,jaccard
+our_model_default,0.5,0.2087,0.1165
+random_mean,,0.3274,
+random_p95,,0.4078,
+nearest_first,,0.3058,0.1805
+sweep_difficulty_weight_0,0.0,0.2816,0.1638
+sweep_difficulty_weight_0.25,0.25,0.1893,0.1046
+sweep_difficulty_weight_0.5,0.5,0.2087,0.1165
+sweep_difficulty_weight_0.75,0.75,0.1942,0.1075
+sweep_difficulty_weight_1.0,1.0,0.2524,0.1444
+sweep_difficulty_weight_1.5,1.5,0.2087,0.1165
